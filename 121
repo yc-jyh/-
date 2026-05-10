@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 | 科技风作品集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #0a0a12;
+            color: #e0e0e0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* 科技背景线条 */
+        .bg-lines {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                90deg,
+                rgba(20,80,255,0.05),
+                rgba(20,80,255,0.05) 1px,
+                transparent 1px,
+                transparent 40px
+            ), repeating-linear-gradient(
+                0deg,
+                rgba(20,80,255,0.05),
+                rgba(20,80,255,0.05) 1px,
+                transparent 1px,
+                transparent 40px
+            );
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* 个人标题 */
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            color: #fff;
+            text-shadow: 0 0 15px #00aaff, 0 0 30px #0066ff;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+            color: #a0d2ff;
+        }
+
+        /* 个人简介 */
+        .profile {
+            background: rgba(20,30,50,0.6);
+            border: 1px solid #00aaff;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 50px;
+            box-shadow: 0 0 20px rgba(0,170,255,0.2);
+        }
+
+        .profile h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background: #004488;
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 14px;
+            border: 1px solid #00aaff;
+        }
+
+        /* 作品集 */
+        .portfolio {
+            margin-bottom: 60px;
+        }
+
+        .portfolio h2 {
+            text-align: center;
+            color: #00aaff;
+            margin-bottom: 30px;
+            font-size: 28px;
+            text-shadow: 0 0 10px #00aaff;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(20,30,50,0.7);
+            border: 1px solid #0088ff;
+            border-radius: 12px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 25px #00aaff;
+            border-color: #00ddff;
+        }
+
+        .card h3 {
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #c0e0ff;
+            font-size: 15px;
+        }
+
+        /* 联系 */
+        .contact {
+            text-align: center;
+            background: rgba(20,30,50,0.5);
+            border: 1px solid #00aaff;
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .contact h2 {
+            color: #00aaff;
+            margin-bottom: 15px;
+        }
+
+        .contact a {
+            color: #00ddff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-lines"></div>
+
+    <div class="container">
+        <!-- 头部 -->
+        <div class="header">
+            <h1>你的名字</h1>
+            <p>科技爱好者 | 创作者 | 作品集展示</p>
+        </div>
+
+        <!-- 个人简介 -->
+        <div class="profile">
+            <h2>关于我</h2>
+            <p>热爱设计、编程与创意创作，专注于简洁高效的作品输出，喜欢用科技与美学结合的方式打造优质内容。</p>
+            <div class="tags">
+                <span class="tag">设计</span>
+                <span class="tag">编程</span>
+                <span class="tag">网页制作</span>
+                <span class="tag">创意作品</span>
+                <span class="tag">科技风</span>
+            </div>
+        </div>
+
+        <!-- 作品集 -->
+        <div class="portfolio">
+            <h2>我的作品集</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>作品 1</h3>
+                    <p>科技风格网页设计 / 响应式布局</p>
+                </div>
+                <div class="card">
+                    <h3>作品 2</h3>
+                    <p>个人工具类项目 / 简洁实用</p>
+                </div>
+                <div class="card">
+                    <h3>作品 3</h3>
+                    <p>创意设计 / 视觉展示</p>
+                </div>
+                <div class="card">
+                    <h3>作品 4</h3>
+                    <p>小程序 / 网页应用</p>
+                </div>
+                <div class="card">
+                    <h3>作品 5</h3>
+                    <p>数据分析 / 可视化展示</p>
+                </div>
+                <div class="card">
+                    <h3>作品 6</h3>
+                    <p>其他创意项目展示</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 联系 -->
+        <div class="contact">
+            <h2>联系我</h2>
+            <p>邮箱：your-email@example.com</p>
+            <p>GitHub：<a href="#">https://github.com/你的用户名</a></p>
+        </div>
+    </div>
+</body>
+</html>
